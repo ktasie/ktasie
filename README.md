@@ -6,7 +6,7 @@ My work spans backend development, Linux systems, containerised applications, cl
 
 ## Core Stack
 
-**Languages:** JavaScript, Node.js, Bash, PHP  
+**Languages:** JavaScript, TypeScript, Node.js, Bash, PHP  
 **Backend:** Express.js, REST APIs, JWT, Microservices  
 **Infrastructure:** Linux, Docker, NGINX, SSL/TLS, CI/CD  
 **Cloud:** AWS, Azure, DigitalOcean, HCS  
@@ -28,6 +28,12 @@ CLI tool that migrated 250+ domains from a legacy Citrix SSL termination platfor
 
 **Tech:** Node.js, Bash, Linux, NGINX, Let’s Encrypt
 
+### [LLM-Assisted Incident Analysis Platform](https://github.com/ktasie/llm-incident-analysis-platform)
+
+Log-centric incident analysis using structured microservice logs, correlation IDs and evidence-constrained LLM diagnostics.
+
+**Tech:** Docker Compose, OpenAI, Docker, MongoDB, Azurite, Azure, NodeJS, expressjs
+
 ### [SSL Toolkit](https://github.com/ktasie/ssl-toolkit)
 
 A production-deployed web application that wraps complex OpenSSL workflows behind a browser interface. Built for system administrators and infrastructure engineers who need to generate, validate, and convert certificates without manually constructing OpenSSL commands.
@@ -47,9 +53,9 @@ Deployed and operate a scalable Modoboa email platform on IaaS infrastructure, c
 **Tech:** Linux, Postfix, Dovecot, Modoboa, NGINX, SSL/TLS
 
 ## Currently Exploring
-- TypeScript
 - Distributed systems
 - Cloud-native architecture
+- Terraform & Kubernetics
 
 ## Engineering Philosophy
 
