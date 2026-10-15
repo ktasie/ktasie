@@ -1,19 +1,26 @@
 # Kelechukwu Tasie
 
-Software & Cloud Engineer focused on backend systems, infrastructure automation, and scalable platform engineering.
+I'm a software and infrastructure professional interested in building reliable backend systems, automating infrastructure operations and solving practical engineering problems.
 
-I build reliable backend tools and cloud infrastructure that simplify operations, reduce manual engineering effort, and improve system reliability.
+My work spans backend development, Linux systems, containerised applications, cloud technologies and operational automation. I also explore observability and AI-assisted troubleshooting through practical projects.
 
 ## Core Stack
 
 **Languages:** JavaScript, Node.js, Bash, PHP  
 **Backend:** Express.js, REST APIs, JWT, Microservices  
 **Infrastructure:** Linux, Docker, NGINX, SSL/TLS, CI/CD  
-**Cloud:** AWS, DigitalOcean, HCS  
+**Cloud:** AWS, Azure, DigitalOcean, HCS  
 **Databases:** MongoDB, MySQL, Redis  
 **Tools:** Git, GitHub, Postman, PowerShell
+**Data and observability:** Structured logging, incident investigation and root-cause analysis
 
 ## Featured Projects
+
+### [Microservice Platform](https://github.com/ktasie/microservices-platform)
+
+Backend microservices platform designed around independently deployable services, RESTful APIs, and containerized infrastructure to support scalable and maintainable system architecture.
+
+**Tech:** Node.js, Express.js, Docker, Azure Container Apps, Azure Cosmos DB, Azure Blob Storage, JWT (RS256), Azure DevOps
 
 ### [NGINX Automation Toolkit](https://github.com/ktasie/nginx-automation)
 
@@ -26,12 +33,6 @@ CLI tool that migrated 250+ domains from a legacy Citrix SSL termination platfor
 A production-deployed web application that wraps complex OpenSSL workflows behind a browser interface. Built for system administrators and infrastructure engineers who need to generate, validate, and convert certificates without manually constructing OpenSSL commands.
 
 **Tech:** Node.js, Express, Linux, SSL/TLS
-
-### [Microservice Platform](https://github.com/ktasie/microservices-platform)
-
-Backend microservices platform designed around independently deployable services, RESTful APIs, and containerized infrastructure to support scalable and maintainable system architecture.
-
-**Tech:** Node.js, Express.js, Docker, Azure Container Apps, Azure Cosmos DB, Azure Blob Storage, JWT (RS256), Azure DevOps
 
 ### MikroTik Auth Prototype
 
