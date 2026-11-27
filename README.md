@@ -16,6 +16,12 @@ My work spans backend development, Linux systems, containerised applications, cl
 
 ## Featured Projects
 
+### [AWS EC2 Deployment & Linux Operations – SSL Toolkit](https://github.com/ktasie/SSL-Toolkit-AWS-Deployment)
+
+Deployed and configured a Node.js application on AWS EC2, demonstrating hands-on cloud infrastructure provisioning, Linux administration, server hardening, application deployment and operational management. Implemented systemd for service lifecycle management, AWS Security Groups for network access control, and journalctl for logging and troubleshooting.
+
+**Tech:** AWS EC2, EBS, Ubuntu, Linux, Bash, Node.js, systemd, SSH.
+
 ### [Microservice Platform](https://github.com/ktasie/microservices-platform)
 
 Backend microservices platform designed around independently deployable services, RESTful APIs, and containerized infrastructure to support scalable and maintainable system architecture.
